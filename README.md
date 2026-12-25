@@ -1,4 +1,4 @@
-# HPAI Modeling and Optimal Control in Poultry
+# Optimal Control of Stochastic HPAI Dynamics in Poultry
 
 This repository contains the MATLAB code of our HPAI model in poultry, for California and Ohio. For each state, we first fit the wild-bird model. Then, we fit the poultry model and solve the optimal control problems.
 
